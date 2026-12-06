@@ -1,0 +1,6 @@
+numpy
+numba
+sympy
+mpmath
+scipy
+matplotlib
